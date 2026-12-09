@@ -1,5 +1,7 @@
 # Document extraction pipeline
 
+Built and measured by [Coreferent](https://www.coreferent.com): how many receipt fields an open vision language model reads right, and how many wrong ones the checks catch. Write-up: [coreferent.com/work/document-extraction-pipeline](https://www.coreferent.com/work/document-extraction-pipeline). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository reads shop receipts into a fixed set of fields with an open-weight vision language model (a model that reads an image of a page), checks every field against arithmetic and format rules and against a second, independent reading, and sends only the doubtful fields to a person. On the 100 receipts of the public CORD v2 test split, one reading by Qwen3-VL-8B-Instruct (4-bit) got 78.3% of 521 fields right, against 55.5% for OCR text with keyword rules. With the checks switched on, 30.3% of fields went to review, 87.9% of the fields accepted without review were right, and 61.1% of the wrong fields were caught; 44 wrong fields still passed both checks.
 
 ## Results
