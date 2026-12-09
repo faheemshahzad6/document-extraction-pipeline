@@ -1,0 +1,159 @@
+receipt,field,reading_a,reading_b,rule_status,failed_rules,readings_agree,label_in_dataset,reading_a_correct
+test-000,subtotal,60.000,60.000,failed,total_sum,True,60.000,True
+test-000,tax,5.455,5.455,failed,total_sum,True,5.455,True
+test-000,discount,-60.000,-60.000,failed,total_sum,True,-60.000,True
+test-000,total,60.000,60.000,failed,total_sum,True,60.000,True
+test-000,card,60.000,,passed,,False,60.000,True
+test-004,items,"ICE BLACKCOFFEE = 82,000; AVOCADO COFFEE = 61,000; CHIKEN KATSU FF = 51,000","ICE BLACKCOFFE = 82,000; AVOCADO COFFEE = 61,000; CHIKEN KATSU FF = 54,000",passed,,False,"ICE BLACKCOFFE = 82,000; AVOCADO COFFEE = 61,000; CHIKEN KATSU FF = 51,000",True
+test-005,tax,2.818,,passed,,False,2.818,True
+test-007,subtotal,"100,909","100,909",failed,total_sum,True,"100,909",True
+test-007,tax,"10,091","10,091",failed,total_sum,True,"10,091",True
+test-007,discount,"100,000","100,000",failed,total_sum,True,,False
+test-007,total,"111,000","111,000",failed,total_sum,True,"111,000",True
+test-008,tax,"4,545",,passed,,False,"4,545",True
+test-012,tax,0,,passed,,False,,False
+test-012,service,0,,passed,,False,,False
+test-012,discount,0,,passed,,False,,False
+test-012,total,"120,000","120,000",failed,change,True,"120,000",True
+test-012,cash,0,,failed,change,False,,False
+test-012,change,0,0,failed,change,True,0,True
+test-012,card,"120,000",Visa.BCA,passed,,False,"120,000",True
+test-013,tax,"4,664",4.66,passed,,False,4.664,True
+test-014,subtotal,"239,000","238,000",failed,items_sum total_sum,False,"238,000",False
+test-014,tax,"17,650","25,585",failed,total_sum,False,"25,585",False
+test-014,service,"25,585","17,850",failed,total_sum,False,"17,850",False
+test-014,discount,"100,000","100,000",failed,total_sum,True,,False
+test-014,total,"281,435","281,435",failed,items_sum total_sum change,True,"281,435",True
+test-014,cash,"200,000","200,000",failed,change,True,"200,000",True
+test-014,change,"18,565","18,565",failed,change,True,"18,565",True
+test-014,items,"RedVelvet Cheese Slc = 38,000; Chicken Baked Rice = 55,000; Fish n Chips = 65,000; Mushroom Soup = 35,000; Iced Tea = 25,000","1 ReVelvet Cheese Slc = 30,000; 1 Chicken Baked Rice = 55,000; 1 Fish n Chips = 65,000; 1 Mushroom Soup = 35,000; 1 Chamomile = 25,000; 1 Iced Tea = 20,000",failed,items_sum,False,"RedVelvet Cheese Slc = 38,000; Chicken Baked Rice = 55,000; Fish n Chips = 65,000; Mushroom Soup = 35,000; Chamomile = 25,000; Iced Tea = 20,000",False
+test-017,discount,(0),(0),failed,format,True,(0),True
+test-017,card,"91,000",,passed,,False,"91,000",True
+test-017,items,"Goblin's Mace = 25,000; Mozarella Hot Dog = 38,000; Chili Pepper Croquette = 14,000; Cheese Croquette = 14,000; Plastik Amook = 0; Plastik Putih = 0; Take Away = 0",Goblin's Mace = 25.000; Mozarella Hot Dog = 38.000; Chili Pepper Croquette = 14.000; Cheese Croquette = 14.000; Plastik Amook = 0; Plastik Putih Take Away = 0,passed,,False,"Goblin's Mace = 25,000; Mozarella Hot Dog = 38,000; Chili Pepper Croquette = 14,000; Cheese Croquette = 14,000; Plastik Amook = 0; Plastik Putih Take Away = 0",False
+test-020,tax,"17,908","34,351",passed,,False,"34,351",False
+test-020,service,"34,351","17,908",passed,,False,"17,908",False
+test-024,card,118.000,Debet Card,passed,,False,118.000,True
+test-026,subtotal,Rp 138.000,Rp 138.000,failed,items_sum,True,Rp 138.000,True
+test-026,total,Rp 138.000,Rp 138.000,failed,items_sum,True,Rp 138.000,True
+test-026,items,Cap Cay = 65.000; Minuman = 4.000; Lain-lain = 65.000,Cap Cay = 65.000; Minuman = 8.000; Lain-lain = 65.000,failed,items_sum,False,Nasi Cap Cay Porsi B esar = 65.000; Teh Tawar = None; Fu Yung Hai = 65.000,False
+test-027,subtotal,"56,000","56,000",failed,total_sum,True,"56,000",True
+test-027,tax,"5,600","5,600",failed,total_sum,True,"5,600",True
+test-027,service,"61,600",5,failed,total_sum,False,,False
+test-027,total,"61,600","61,600",failed,total_sum,True,"61,600",True
+test-029,card,"145,900",True,passed,,False,"[145,900]",True
+test-031,subtotal,"85,500","85,500",failed,total_sum,True,"85,500",True
+test-031,tax,"10,260","18,126",failed,total_sum,False,"18,126",False
+test-031,service,"18,126","10,260",failed,total_sum,False,"10,260",False
+test-031,discount,"-85,500","-85,500",failed,total_sum,True,,False
+test-031,total,"113,886","113,886",failed,total_sum,True,"113,886",True
+test-031,items,"SALMON PESTO = 85,500","SALMON PESTO = 85,500; SALMON PESTO = 85,500",passed,,False,"SALMON PESTO = 85,500; SALMON PESTO = 85,500",False
+test-033,subtotal,"117,500","117,500",failed,items_sum total_sum,True,"117,500",True
+test-033,tax,"19,557","19,557",failed,total_sum,True,"19,557",True
+test-033,service,"11,070","11,070",failed,total_sum,True,"11,070",True
+test-033,discount,"-67,000","-67,000",failed,total_sum,True,,False
+test-033,total,"148,127","148,127",failed,items_sum total_sum,True,"148,127",True
+test-033,items,"GRILLED BABY POTATO (R) = 50,500; HOT TUNA = 67,000; HOT TUNA = 67,000","GRILLED BABY POTATO (R = 50,500; HOT TUNA = 67,000; HOT TUNA = 67,000",failed,items_sum,True,"GRILLED BABY POTATO (R = 50,500; HOT TUNA = 67,000; HOT TUNA = 67,000",True
+test-038,tax,"42,135","60,394",passed,,False,"60,394",False
+test-038,service,"60,394","42,135",passed,,False,"42,135",False
+test-039,subtotal,"3,412,800",,failed,items_sum total_sum,False,,False
+test-039,discount,"1,555,200",,failed,total_sum,False,,False
+test-039,total,"3,412,800","3,112,800",failed,items_sum total_sum,False,,False
+test-039,card,"3,412,800","3,112,800",passed,,False,"3,112,800",False
+test-039,items,"HPL754DR LUNCH BOX 3P SET W/RED BAG & SPOON = 243,000; HPL500 RICE CASE 7L W/CUP = 195,000; HPL754RB LUNCH BOX 3P SET W/BLACK BAG & SPOON = 243,000","HPL754DR LUNCH BOX 3P SET W/RED BAG & SPOON = 243,000; HPL500 RICE CASE 7L W/CUP = 195,000; HPL754DB LUNCH BOX 3P SET W/BLACK BAG & SPOON = 243,000",failed,items_sum,True,"LUNCH BOX 3P SET W/RED BAG & SP00 N. = 1,944,000; RICE CASE 7L W/CUP = 975,000; LUNCH BOX 3P SET W/BLACK BAG & SP OON = 972,000",False
+test-040,subtotal,"68,000","68,000",failed,items_sum,True,,False
+test-040,total,"68,000","68,000",failed,items_sum,True,"68,000",True
+test-040,items,"Snack Lestari All = 27,000; Bakery Aneka Sisir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll = 7,000","Snack Lestari All = 27,000; Bakery Aneka Sisir banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll = 7,000",failed,items_sum,True,"Snack Lestari All = 54,000; Bakery Aneka Sisir Banana,Pizza,yoko,Mar mer,Daging,abon,keju,cokelat,dll = 14,000",False
+test-041,service,48982.68,46982.68,passed,,False,48982.68,True
+test-041,items,Chicken Maryland = 47619.00; Cappucino (Hot/Iced) = 30303.00; Naga Lychee Juice = 34632.00; Cafe Latte = 30303.00; Hot Chocolate Marshmello = 30303.00; Chicken Cesar Salad = 43290.00; Mineral Water = 12987.00; Mineral Water = 12987.00; Lychee/Peach/Lemon/Mango = 25974.00; Chicken Maryland = 47619.00,Chicken Maryland = 47619.00; Cappucino (Hot/Iced) = 30303.00; Naga Lychee Juice = 34632.00; Cafe Latte = 30303.00; Hot Chocolate Marshmello = 30303.00; Chicken Cesar Salad = 43290.00; Mineral Water = 12387.00; Mineral Water = 12387.00; Lychee/Peach/Lemon/Mango = 25974.00; Chicken Maryland = 47619.00,passed,,False,Chicken Maryland = 47619.00; Cappucino (Hot/Iced) = 30303.00; Naga Lychee Juice = 34632.00; Cafe Latte = 30303.00; Hot Chocolate Marshmallo = 30303.00; Chicken Cesar Salad = 43290.00; Mineral Water = 12987.00; Mineral Water = 12987.00; Lychee/Peach/Lemon/Mango = 25974.00; Chicken Maryland = 47619.00,True
+test-043,subtotal,Rp165000.00,Rp165000.00,failed,total_sum,True,Rp 165000.00,True
+test-043,tax,Rp15000.00,Rp15000.00,failed,total_sum,True,Rp 15000.00,True
+test-043,total,Rp165000.00,Rp165000.00,failed,total_sum,True,Rp 165000.00,True
+test-043,items,Cheese Tart = Rp165000.00,Cheese Tart = 165000.00; Box of 6 = 165000.00,passed,,False,Cheese Tart = 165000.00,True
+test-047,card,"63,000.00",DEBIT CARD,passed,,False,"63,000.00",True
+test-049,total,"23,000","23,000",failed,change,True,"23,000",True
+test-049,cash,"30,000","30,000",failed,change,True,"50,000",False
+test-049,change,"27,000","27,000",failed,change,True,"27,000",True
+test-050,tax,"1,773",,passed,,False,"1,773",True
+test-050,total,"19,500","19,500",failed,change,True,"19,500",True
+test-050,cash,"100,000","100,000",failed,change,True,"100,000",True
+test-050,change,"60,500","60,500",failed,change,True,"80,500",False
+test-051,tax,"30,365",10%,passed,,False,"30,365",True
+test-051,card,"334,000",DEBIT BCA,passed,,False,"334,000",True
+test-053,tax,11.235,10,passed,,False,11.235,True
+test-053,service,5.350,5,passed,,False,5.350,True
+test-056,change,"1,001",,passed,,False,"1,001",True
+test-056,items,"AIR MINERAL = 8,181",,passed,,False,"AIR MINERAL = 8,181",True
+test-058,tax,"5,500",,passed,,False,"5,500",True
+test-058,total,"60,500","100,000",passed,,False,"60,500",True
+test-059,items,"2 Tahu Isi = 78,000; 5 Tea = 30,000; 1 Kepiting 7-8.4ons - Chilly 0.7 = 297,490; 1 Udang Telur Asin - Regular = 47,500; 1 Kailan 2 Rasa = 45,000; 1 Mantau - 2 pcs = 25,000; 2 Sweet Tea = 16,000; 7 Nasi Putih = 42,000; 1 Mantau - 3 pcs = 37,500","2 Tahu Isi = 78,000; 5 Tea = 30,000; 1 Kepiting 7-8.4ons - Chilly 0.7 = 297,490; 1 Udang Telur Asin - Regular = 47,500; 1 Kailan 2 Rasa = 45,000; 1 Mantau - 2 pcs = 25,000; 2 Sweet Tea = 16,000; 7 Nasi Putih = 42,000; 1 Mantau - 3 pcs = 37,600",passed,,False,"Tahu Isi = 78,000; Tea = 30,000; Kepiting 7-8.4ons - Chilly 0.7 1 = 297,490; Udang Telur Asin - Regular = 47,500; Kailan 2 Rasa = 45,000; Mantau - 2 pcs = 25,000; Sweet Tea = 16,000; Nasi Putih = 42,000; Mantau - 3 pcs = 37,500",True
+test-060,subtotal,26.250,26.250,failed,items_sum,True,26.250,True
+test-060,tax,-,-,failed,format,True,-,True
+test-060,total,26.250,26.250,failed,items_sum,True,26.250,True
+test-060,items,Topping Milo Sparkle (untuk 1 Porsi) = 1.250; Bola Ubi Mini Original (14 Pcs) = 12.500,Topping Milo Sparkle (untuk 1 Porsi) = 1.250; Bola Ubi Mini Original (14 Pcs) = 12.500,failed,items_sum,True,Topping Milo Sparkle (untuk 1 Po rsi) = 1.250; Bola Ubi Mini Original (14 Pcs ) = 25.000,False
+test-061,subtotal,"24,500","24,500",failed,items_sum total_sum,True,"24,500",True
+test-061,discount,"-7,200",,failed,total_sum,False,,False
+test-061,total,"24,500","24,500",failed,items_sum total_sum,True,"24,500",True
+test-061,items,TALAM UNGU = 3500; AREM - AREM = 3000; LEMPER = 3000; MIKA SEDANG = 0; PLASTIK KECIL = 0; TEH KOTAK = 5000,TALAM UNGU = 3500; AREM - AREM = 3000; LEMPER = 3000; MIKA SEDANG = 0; PLASTIK KECIL = 0; TEH KOTAK = 5000,failed,items_sum,True,"TALAM UNGU = 6,500; AREM - AREM = 8,000; LEMPER = 18,000; MIKA SEDANG = 0; PLASTIK KECIL = 0; TEH KOTAK = 5,000",False
+test-063,items,Kopi Susu Kampung. Ice = 19.000; Kopi Susu Kampung - Less Ice = 0; Kopi Susu Kampung. Ice = 38.000,Kopi Susu Kampung. = 19.000; Kopi Susu Kampung - Less Ice = None; Kopi Susu Kampung. = 38.000,passed,,False,Kopi Susu Kampung. = 19.000; Kopi Susu Kampung. = 38.000,False
+test-065,tax,-,-,failed,format,True,-,True
+test-066,subtotal,"36,364","36,364",failed,total_sum,True,"36,364",True
+test-066,tax,10.000Z,10.000%,failed,format total_sum,True,"3,636",False
+test-066,total,"40,000","40,000",failed,total_sum,True,"40,000",True
+test-068,subtotal,"20,000","20,000",failed,total_sum,True,,False
+test-068,total,"50,000","50,000",failed,total_sum change,True,"20,000",False
+test-068,cash,"50,000","50,000",failed,change,True,"50,000",True
+test-068,change,"30,000","30,000",failed,change,True,"30,000",True
+test-070,subtotal,"1,343,000","1,343,000",failed,items_sum,True,"1,343,000",True
+test-070,total,"1,565,938","1,565,938",failed,items_sum,True,"1,565,938",True
+test-070,items,"UDANG RE = 216,000; AYM GR JUN NJAN = 108,000; SAPO TH SEAFOOD = 172,000; POCAI 3 = 111,000; GURAME FILLET M ASAM MANIS = 163,000; BIHUN GORENG JJ = 116,000; ICED TEA = 12,000; NASI PUTIH = 10,000","UDANG RE = 216,000; AYM GR JUN NJAN = 108,000; SAPO TH SEAFOOD = 172,000; POCAI 3 = 111,000; GURAME FILLET M ASAM MANIS = 163,000; BIHUN GORENG JJ = 116,000; NASI PUTIH = 12,000; NASI PUTIH = 10,000",failed,items_sum,True,"UDANG RE = 432,000; =*LARGE*== = None; AYM GR JUN NJAN = 108,000; SAPO TH SEAFOOD = 172,000; POCAI 3 = 222.000; =*MEDIUM*= = None; GURAME FILLET M = 163,000; BIHUN GORENG JJ = 116,000; ICED TEA = 60,000; NASI PUTIH = 70,000",False
+test-071,subtotal,198000,198000,failed,total_sum,True,,False
+test-071,total,200200,198000,failed,total_sum change,False,198000,False
+test-071,cash,200200,200200,failed,change,True,200200,True
+test-071,change,2200,22000,failed,change,False,22000,False
+test-074,subtotal,"278,000","278,000",failed,items_sum,True,"278,000",True
+test-074,total,"330,264","330,264",failed,items_sum,True,"330,264",True
+test-074,items,"BLACKCURRANT = 32,000; SPRITE = 32,000; GRILLED CALAMARI = 85,000; DANISH FISH & CHIPS DF = 129,000; NEW YORK FISH & CHIPS = 214,000","BLACKCURRANT = 32,000; SPRITE = 32,000; GRILLED CALAMARI = 85,000; DINE FOR 2 = 129,000; DANISH FISH & CHIPS DF = ---; NEW YORK FISH & CHIPS = ---",failed,items_sum,False,"BLACKCURRANT = 32,000; SPRITE = 32,000; GRILLED CALAMARI = 85,000; DINE FOR 2 = 129,000",False
+test-076,subtotal,110000,,failed,items_sum,False,,False
+test-076,total,110000,110000,failed,items_sum,True,,False
+test-076,items,BASO TAHU = *46000; NASI PUTIH = *6000; BASO TAHU = *46000; NASI PUTIH = 6000,BASO TAHU = 46000; NASI PUTIH = 6000; BASO TAHU = 46000; 2x 6000 = 6000; NASI PUTIH = 12000,failed,items_sum,False,BASO TAHU = *46000; NASI PUTIH = *6000; BASO TAHU = *46000; NASI PUTIH = *12000,False
+test-078,subtotal,25.00,30.000,passed,,False,,False
+test-078,tax,5.00,,passed,,False,,False
+test-078,total,30.00,30.000,passed,,False,30.000,False
+test-078,cash,30.00,30.000,passed,,False,30.000,False
+test-078,items,Lemon Tea (L) = 25.00; Extra Jelly Lychee = 5.00,Lemon Tea (L) = 25.000; Extra Jelly Lychee = 5.000,passed,,False,Lemon Tea (L) = 25.000,False
+test-079,tax,0,,passed,,False,,False
+test-081,subtotal,28.000,50.000,failed,items_sum total_sum,False,,False
+test-081,tax,0,,failed,total_sum,False,,False
+test-081,total,50.000,50.000,failed,items_sum total_sum,True,50.000,True
+test-081,items,3002-Kyoto Choco Mochi = 14.000; 1001-Choco Bun = 22.000; 6001-Plastic Bag Small = 0,3002-Kyoto Choco Mochi = 28.000; 1001-Choco Bun = 22.000; 6001-Plastic Bag Small = 0,failed,items_sum,False,3002-Kyoto Choco Mochi = 28.000; 1001-Choco Bun = 22.000; 6001-Plastic Bag Small = 0,False
+test-082,subtotal,"385,000","385,000",failed,items_sum,True,"385,000",True
+test-082,total,"385,000","385,000",failed,items_sum,True,"385,000",True
+test-082,card,"385,000",VISA MASTER,passed,,False,"385,000",True
+test-082,items,"Chocolate Log Cake = 115,000; Snowman Cake Chocolate = 60,000; Strawberry Log Cake = 105,000","Chocolate Log Cake = 115,000; Snowman Cake Chocolate = 60,000; Strawberry Log Cake = 105,000",failed,items_sum,True,"Chocolate Log Cake = 115,000; Snowman Cake Chocolate = 60,000; Strawberry Log Cake = 210,000",False
+test-084,subtotal,Rp 36.000,Rp 36.000,failed,items_sum,True,Rp 36.000,True
+test-084,total,Rp 39.600,Rp 39.600,failed,items_sum,True,Rp 39.600,True
+test-084,items,Kroket = @12.000; Arem Arem = @12.000,Kroket = @12.000; Arem Arem = @12.000,failed,items_sum,True,Kroket = 12.000; Arem Arem = 24.000,False
+test-087,tax,"3,650",10.0%,passed,,False,"3,650",True
+test-087,card,"40,150",5183230101,passed,,False,"40,150",True
+test-088,card,"47,000",VISA 8945,passed,,False,"47,000",True
+test-089,tax,0,,passed,,False,,False
+test-090,tax,"2,681",,passed,,False,"2,681",True
+test-091,subtotal,"21,000",21.000,failed,total_sum,True,,False
+test-091,discount,"9,000",,failed,total_sum,False,,False
+test-091,total,"21,000",21.000,failed,total_sum,True,21.000,True
+test-092,subtotal,240.000,240.000,failed,items_sum,True,,False
+test-092,total,240.000,240.000,failed,items_sum,True,240.000,True
+test-092,items,TICKET CP = 60.000,TICKET CP = 60.000,failed,items_sum,True,"- TICKET CP = 240,000",False
+test-094,card,"140,063",CREDIT CAR:,passed,,False,"140,063",True
+test-095,total,"61,799","62,000",passed,,False,"61,799",True
+test-096,items,"BBQ Chicken = 41,000; - Tidak Pedas = 0","BBQ Chicken = 41,000; - Tidak Pedas = 41,000",passed,,False,"BBQ Chicken = 41,000",False
+test-097,subtotal,40.000,55.000,failed,items_sum,False,,False
+test-097,tax,9.000,,passed,,False,,False
+test-097,service,6.000,,passed,,False,,False
+test-097,total,55.000,55.000,failed,items_sum,True,55.000,True
+test-097,items,BUBUR GO = 20.000; PUYUH GO = 6.000; SATECATI&GO = 9.000,BUBUR GO = 20.000; PUYUH GO = 6.000; SATECATI&GO = 3.000,failed,items_sum,False,BUBUR GO = 40.000; PUYUH GO = 6.000; SATE ATI GO = 9.000,False
+test-098,subtotal,"215,000","215,000",failed,items_sum,True,"215,000",True
+test-098,total,"250,690","250,690",failed,items_sum,True,"250,690",True
+test-098,items,"BLACK PEPPER MEATBALL PAS = 79,000; TRUFFLE CREAM = 77,000; EARL GREY MILK TEA = 215,000","BLACK PEPPER MEATBALL PAS = 79,000; TRUFFLE CREAM = 77,000; EARL GREY MILK TEA = 59,000",failed,items_sum,False,"BLACK PAPPER MEATBALL PAS = 79,000; TRUFFLE CREAM = 77,000; EARL GREY MILK TEA = 59,000",False
+test-099,total,"75,000","75,000",failed,card_total,True,"75,000",True
+test-099,card,2,False,failed,card_total,False,"75,000",False

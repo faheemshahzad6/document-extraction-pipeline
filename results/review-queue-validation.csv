@@ -1,0 +1,25 @@
+receipt,field,reading_a,reading_b,rule_status,failed_rules,readings_agree,label_in_dataset,reading_a_correct
+validation-002,tax,"1,819",10% Tax Included,passed,,False,"1,818",False
+validation-003,tax,0,,passed,,False,0,True
+validation-003,discount,70% Less Ice,0,failed,format,False,,False
+validation-004,tax,0,,passed,,False,,False
+validation-006,items,"POTATO SAUSAGE BREAD = 19,000; OREO GREEN TEA SPREAD = 52,000; WHITE CHOCO BANANA SPREAD = 52,000","POTATO SAUSAGE BREAD = 19,000; OREO GREEN TEA SPREAD = 12,000; WHITE CHOCO BANANA SPREAD = 12,000",passed,,False,"POTATO SAUSAGE BREAD = 19,000; OREO GREEN TEA SPREAD = 52,000; WHITE CHOCO BANANA SPREAD = 52,000",True
+validation-007,subtotal,"63,636","63,636",failed,total_sum,True,"63,636",True
+validation-007,discount,"-9,545","-9,545",failed,total_sum,True,"-9,545",True
+validation-007,total,"59,500","59,500",failed,total_sum,True,"59,500",True
+validation-008,subtotal,"11,700","11,700",failed,items_sum total_sum,True,"11,700",True
+validation-008,discount,"-7,800","-7,800",failed,total_sum,True,,False
+validation-008,total,"11,700","11,700",failed,items_sum total_sum,True,"11,700",True
+validation-008,items,TALAM UNGU = @6500; MIKA KECIL = @0,TALAM UNGU = @6500; MIKA KECIL = @0,failed,items_sum,True,"TALAM UNGU = 19,500; MIKA KECIL = 0",False
+validation-011,tax,8.100,,passed,,False,8.100,True
+validation-011,card,,89.100,unchecked,,False,89.100,False
+validation-012,card,72.000,,passed,,False,,False
+validation-013,total,"45,500","45,500",failed,change,True,"45,500",True
+validation-013,cash,"50,000","50,000",failed,change,True,"50,000",True
+validation-013,change,"-4,500","-4,500",failed,change,True,"-4,500",True
+validation-014,subtotal,Rp 36.000,Rp 36.000,failed,items_sum,True,Rp 36.000,True
+validation-014,total,Rp 39.600,Rp 39.600,failed,items_sum,True,Rp 39.600,True
+validation-014,items,Aremin Arem = @12.000; Kroket = @12.000,Arem Arem = @12.000; Kroket = @12.000,failed,items_sum,True,Arem Arem = 24.000; Kroket = 12.000,False
+validation-015,subtotal,Rp 54.000,Rp 54.000,failed,items_sum,True,Rp 54.000,True
+validation-015,total,Rp 59.400,Rp 59.400,failed,items_sum,True,Rp 59.400,True
+validation-015,items,Areem Arem = 12.000; Pepenero Pastel = 15.000,Arem Arem = 12.000; Pepenero Pastel = 15.000,failed,items_sum,True,Arem Arem = 24.000; Pepenero Pastel = 30.000,False

@@ -1,0 +1,369 @@
+{
+  "split": "validation",
+  "receipts": 16,
+  "parsed_ok": {
+    "A": 16,
+    "B": 16
+  },
+  "units": 88,
+  "units_by_field": {
+    "subtotal": 16,
+    "total": 16,
+    "cash": 12,
+    "change": 13,
+    "items": 16,
+    "tax": 9,
+    "discount": 3,
+    "card": 3
+  },
+  "accuracy": {
+    "vlm_reading_A": {
+      "subtotal": {
+        "units": 16,
+        "correct": 10,
+        "accuracy": 0.625
+      },
+      "tax": {
+        "units": 9,
+        "correct": 6,
+        "accuracy": 0.6666666666666666
+      },
+      "discount": {
+        "units": 3,
+        "correct": 1,
+        "accuracy": 0.3333333333333333
+      },
+      "total": {
+        "units": 16,
+        "correct": 16,
+        "accuracy": 1.0
+      },
+      "cash": {
+        "units": 12,
+        "correct": 12,
+        "accuracy": 1.0
+      },
+      "change": {
+        "units": 13,
+        "correct": 13,
+        "accuracy": 1.0
+      },
+      "card": {
+        "units": 3,
+        "correct": 1,
+        "accuracy": 0.3333333333333333
+      },
+      "items": {
+        "units": 16,
+        "correct": 12,
+        "accuracy": 0.75
+      }
+    },
+    "vlm_reading_B": {
+      "subtotal": {
+        "units": 16,
+        "correct": 10,
+        "accuracy": 0.625
+      },
+      "tax": {
+        "units": 8,
+        "correct": 4,
+        "accuracy": 0.5
+      },
+      "service": {
+        "units": 1,
+        "correct": 0,
+        "accuracy": 0.0
+      },
+      "discount": {
+        "units": 4,
+        "correct": 1,
+        "accuracy": 0.25
+      },
+      "total": {
+        "units": 16,
+        "correct": 16,
+        "accuracy": 1.0
+      },
+      "cash": {
+        "units": 12,
+        "correct": 12,
+        "accuracy": 1.0
+      },
+      "change": {
+        "units": 13,
+        "correct": 13,
+        "accuracy": 1.0
+      },
+      "card": {
+        "units": 3,
+        "correct": 2,
+        "accuracy": 0.6666666666666666
+      },
+      "items": {
+        "units": 16,
+        "correct": 11,
+        "accuracy": 0.6875
+      }
+    },
+    "ocr_regex": {
+      "subtotal": {
+        "units": 10,
+        "correct": 7,
+        "accuracy": 0.7
+      },
+      "tax": {
+        "units": 8,
+        "correct": 6,
+        "accuracy": 0.75
+      },
+      "discount": {
+        "units": 2,
+        "correct": 1,
+        "accuracy": 0.5
+      },
+      "total": {
+        "units": 16,
+        "correct": 13,
+        "accuracy": 0.8125
+      },
+      "cash": {
+        "units": 12,
+        "correct": 6,
+        "accuracy": 0.5
+      },
+      "change": {
+        "units": 13,
+        "correct": 7,
+        "accuracy": 0.5384615384615384
+      },
+      "card": {
+        "units": 3,
+        "correct": 1,
+        "accuracy": 0.3333333333333333
+      },
+      "items": {
+        "units": 16,
+        "correct": 7,
+        "accuracy": 0.4375
+      }
+    }
+  },
+  "ocr_regex_overall": {
+    "units": 80,
+    "correct": 48
+  },
+  "vlm_reading_A_overall": {
+    "units": 88,
+    "correct": 71
+  },
+  "vlm_reading_B_overall": {
+    "correct": 69,
+    "units": 89
+  },
+  "policies": {
+    "accept_all": {
+      "policy": "accept_all",
+      "units": 88,
+      "accepted": 88,
+      "sent_to_review": 0,
+      "review_rate": 0.0,
+      "accepted_correct": 71,
+      "accepted_accuracy": 0.8068181818181818,
+      "errors_total": 17,
+      "errors_let_through": 17,
+      "errors_caught_share": 0.0,
+      "correct_sent_to_review": 0
+    },
+    "agreement_only": {
+      "policy": "agreement_only",
+      "units": 88,
+      "accepted": 80,
+      "sent_to_review": 8,
+      "review_rate": 0.09090909090909091,
+      "accepted_correct": 68,
+      "accepted_accuracy": 0.85,
+      "errors_total": 17,
+      "errors_let_through": 12,
+      "errors_caught_share": 0.29411764705882354,
+      "correct_sent_to_review": 3
+    },
+    "rules_only": {
+      "policy": "rules_only",
+      "units": 88,
+      "accepted": 71,
+      "sent_to_review": 17,
+      "review_rate": 0.19318181818181818,
+      "accepted_correct": 59,
+      "accepted_accuracy": 0.8309859154929577,
+      "errors_total": 17,
+      "errors_let_through": 12,
+      "errors_caught_share": 0.29411764705882354,
+      "correct_sent_to_review": 12
+    },
+    "rules_and_agreement": {
+      "policy": "rules_and_agreement",
+      "units": 88,
+      "accepted": 64,
+      "sent_to_review": 24,
+      "review_rate": 0.2727272727272727,
+      "accepted_correct": 56,
+      "accepted_accuracy": 0.875,
+      "errors_total": 17,
+      "errors_let_through": 8,
+      "errors_caught_share": 0.5294117647058824,
+      "correct_sent_to_review": 15
+    },
+    "confirmed_and_agreement": {
+      "policy": "confirmed_and_agreement",
+      "units": 88,
+      "accepted": 60,
+      "sent_to_review": 28,
+      "review_rate": 0.3181818181818182,
+      "accepted_correct": 53,
+      "accepted_accuracy": 0.8833333333333333,
+      "errors_total": 17,
+      "errors_let_through": 7,
+      "errors_caught_share": 0.5882352941176471,
+      "correct_sent_to_review": 18
+    }
+  },
+  "policy_names": {
+    "accept_all": "Accept every field of one reading",
+    "agreement_only": "Accept when two readings agree",
+    "rules_only": "Accept unless a rule failed",
+    "rules_and_agreement": "Accept when no rule failed and two readings agree",
+    "confirmed_and_agreement": "Accept only when a rule confirmed it and two readings agree"
+  },
+  "rules_on_gold": {
+    "items_sum": {
+      "applied": 16,
+      "failed": 1
+    },
+    "change": {
+      "applied": 11,
+      "failed": 1
+    },
+    "total_sum": {
+      "applied": 10,
+      "failed": 0
+    },
+    "tax_share": {
+      "applied": 8,
+      "failed": 0
+    },
+    "format": {
+      "applied": 1,
+      "failed": 1
+    },
+    "card_total": {
+      "applied": 2,
+      "failed": 0
+    }
+  },
+  "rules_on_reading_A": {
+    "items_sum": {
+      "applied": 16,
+      "failed": 3
+    },
+    "total_sum": {
+      "applied": 16,
+      "failed": 2
+    },
+    "change": {
+      "applied": 11,
+      "failed": 1
+    },
+    "tax_share": {
+      "applied": 8,
+      "failed": 0
+    },
+    "format": {
+      "applied": 1,
+      "failed": 1
+    },
+    "card_total": {
+      "applied": 2,
+      "failed": 0
+    }
+  },
+  "line_items_reading_A": {
+    "gold": 28,
+    "pred": 29,
+    "price_match": 24,
+    "name_price_match": 22
+  },
+  "breakdown": [
+    {
+      "rule_status": "failed",
+      "readings_agree": false,
+      "correct": false,
+      "units": 1
+    },
+    {
+      "rule_status": "failed",
+      "readings_agree": true,
+      "correct": false,
+      "units": 4
+    },
+    {
+      "rule_status": "failed",
+      "readings_agree": true,
+      "correct": true,
+      "units": 12
+    },
+    {
+      "rule_status": "passed",
+      "readings_agree": false,
+      "correct": false,
+      "units": 3
+    },
+    {
+      "rule_status": "passed",
+      "readings_agree": false,
+      "correct": true,
+      "units": 3
+    },
+    {
+      "rule_status": "passed",
+      "readings_agree": true,
+      "correct": false,
+      "units": 7
+    },
+    {
+      "rule_status": "passed",
+      "readings_agree": true,
+      "correct": true,
+      "units": 53
+    },
+    {
+      "rule_status": "unchecked",
+      "readings_agree": false,
+      "correct": false,
+      "units": 1
+    },
+    {
+      "rule_status": "unchecked",
+      "readings_agree": true,
+      "correct": false,
+      "units": 1
+    },
+    {
+      "rule_status": "unchecked",
+      "readings_agree": true,
+      "correct": true,
+      "units": 3
+    }
+  ],
+  "fields": [
+    "subtotal",
+    "tax",
+    "service",
+    "discount",
+    "total",
+    "cash",
+    "change",
+    "card",
+    "items"
+  ]
+}

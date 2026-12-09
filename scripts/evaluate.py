@@ -72,7 +72,9 @@ def main():
     # How the checks behave on the gold labels themselves: a rule that fails there is a false alarm.
     gold_fail, gold_apply, pred_fail, pred_apply = Counter(), Counter(), Counter(), Counter()
     for i in ids:
-        for r in check(golds[i]):
+        # A field labelled twice is checked with its first value.
+        first = {k: (v[0] if isinstance(v, list) and k != "items" else v) for k, v in golds[i].items()}
+        for r in check(first):
             gold_apply[r["rule"]] += 1
             gold_fail[r["rule"]] += not r["ok"]
         for r in check(pa[i]):

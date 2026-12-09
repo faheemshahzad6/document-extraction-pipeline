@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "receipts": 16,
+      "seconds": 259.3,
+      "peak_memory_gb": 9.62
+    }
+  ],
+  "model": "mlx-community/Qwen3-VL-8B-Instruct-4bit",
+  "revision": "defcdea7cc7a4b0858fea563cbbce171d328e457",
+  "reading": "B",
+  "canvas": [
+    768,
+    1024
+  ],
+  "inner": [
+    672,
+    896
+  ],
+  "prompt": "This image is a receipt. Transcribe its purchased lines and payment figures into JSON. Give items first: a list of objects with name, count and price, exactly as written. Then card (paid by card), change (money returned), cash (money handed over), total (the final amount due), discount, service (service charge), tax and subtotal. Write numbers as they appear on the paper and write null when the receipt does not show a value. Output compact JSON on one line and nothing else.",
+  "decoding": "greedy",
+  "max_tokens": 700,
+  "batch": 16
+}

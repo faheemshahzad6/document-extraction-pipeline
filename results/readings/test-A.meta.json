@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "receipts": 36,
+      "seconds": 423.1,
+      "peak_memory_gb": 9.66
+    }
+  ],
+  "model": "mlx-community/Qwen3-VL-8B-Instruct-4bit",
+  "revision": "defcdea7cc7a4b0858fea563cbbce171d328e457",
+  "reading": "A",
+  "canvas": [
+    768,
+    1024
+  ],
+  "inner": [
+    768,
+    1024
+  ],
+  "prompt": "Read this shop receipt and fill in the fields. Copy every amount exactly as printed. Use null for a field that is not printed on the receipt; do not calculate missing values. Fields: subtotal, tax, service (service charge), discount, total (amount to pay), cash (cash paid), change, card (amount paid by card), items (each line item with name, count and price as printed). Answer with one line of compact JSON only, with keys {\"subtotal\",\"tax\",\"service\",\"discount\",\"total\",\"cash\",\"change\",\"card\",\"items\":[{\"name\",\"count\",\"price\"}]}.",
+  "decoding": "greedy",
+  "max_tokens": 700,
+  "batch": 16
+}

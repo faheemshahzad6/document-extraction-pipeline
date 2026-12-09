@@ -23,7 +23,9 @@ def table(header: list[str], rows: list[list[str]]) -> str:
 def build(ev: dict, meta: dict) -> str:
     parts = []
     ocr, a, b = ev["ocr_regex_overall"], ev["vlm_reading_A_overall"], ev["vlm_reading_B_overall"]
-    parts.append(f"Test split: {ev['receipts']} receipts, {ev['units']} scored fields for the model's first reading.")
+    parts.append(f"Test split: {ev['receipts']} receipts, {ev['units']} scored fields for the model's first reading. "
+                 "A field counts when the label or the reading has a value, so each reader is scored on a "
+                 "slightly different number of fields; a value filled in where the label has none counts as wrong.")
     parts.append(table(["Reader", "Fields scored", "Correct", "Accuracy"], [
         ["OCR plus keyword rules (baseline)", str(ocr["units"]), str(ocr["correct"]), pct(ocr["correct"] / ocr["units"])],
         ["Vision language model, reading A", str(a["units"]), str(a["correct"]), pct(a["correct"] / a["units"])],
@@ -75,9 +77,11 @@ def main():
     rd = ROOT / "results" / "readings"
     meta = {}
     for x, label in (("A", "Model reading A"), ("B", "Model reading B")):
+        # Time comes from the batches themselves, so a run that was stopped and resumed is fully counted.
+        lines = [json.loads(x) for x in (rd / f"test-{x}.jsonl").open()]
         m = json.loads((rd / f"test-{x}.meta.json").read_text())
-        meta[label] = {"receipts": sum(r["receipts"] for r in m["runs"]),
-                       "seconds": sum(r["seconds"] for r in m["runs"]),
+        meta[label] = {"receipts": len(lines),
+                       "seconds": sum(d["batch_seconds"] / d["batch_size"] for d in lines),
                        "peak_memory_gb": max(r["peak_memory_gb"] for r in m["runs"])}
     ocr_meta = rd / "test-ocr.meta.json"
     if ocr_meta.exists():
