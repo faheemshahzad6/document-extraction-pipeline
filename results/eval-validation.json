@@ -293,6 +293,23 @@
     "price_match": 24,
     "name_price_match": 22
   },
+  "let_through_rules_and_agreement": [
+    {
+      "field": "subtotal",
+      "kind": "filled in where the label has none",
+      "units": 6
+    },
+    {
+      "field": "items",
+      "kind": "wrong value",
+      "units": 1
+    },
+    {
+      "field": "tax",
+      "kind": "left empty",
+      "units": 1
+    }
+  ],
   "breakdown": [
     {
       "rule_status": "failed",

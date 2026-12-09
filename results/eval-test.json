@@ -304,6 +304,53 @@
     "price_match": 223,
     "name_price_match": 178
   },
+  "let_through_rules_and_agreement": [
+    {
+      "field": "subtotal",
+      "kind": "filled in where the label has none",
+      "units": 24
+    },
+    {
+      "field": "items",
+      "kind": "wrong value",
+      "units": 10
+    },
+    {
+      "field": "total",
+      "kind": "filled in where the label has none",
+      "units": 3
+    },
+    {
+      "field": "service",
+      "kind": "filled in where the label has none",
+      "units": 2
+    },
+    {
+      "field": "discount",
+      "kind": "filled in where the label has none",
+      "units": 1
+    },
+    {
+      "field": "cash",
+      "kind": "left empty",
+      "units": 1
+    },
+    {
+      "field": "tax",
+      "kind": "left empty",
+      "units": 1
+    },
+    {
+      "field": "change",
+      "kind": "filled in where the label has none",
+      "units": 1
+    },
+    {
+      "field": "cash",
+      "kind": "wrong value",
+      "units": 1
+    }
+  ],
   "breakdown": [
     {
       "rule_status": "failed",

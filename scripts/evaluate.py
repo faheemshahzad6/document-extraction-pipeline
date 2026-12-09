@@ -11,6 +11,7 @@ from document_extraction_pipeline.rules import check
 from document_extraction_pipeline.scoring import (
     POLICIES,
     UNITS,
+    accept,
     item_scores,
     per_field_accuracy,
     policy_summary,
@@ -87,6 +88,24 @@ def main():
     for i in ids:
         items.update(item_scores(golds[i]["items"], pa[i]["items"]))
     out["line_items_reading_A"] = dict(items)
+
+    # The wrong fields the design policy lets through, by field and by kind of mistake.
+    through = Counter()
+    for r in rows_a:
+        if r["correct"] or not accept("rules_and_agreement", r["status"], r["agree"]):
+            continue
+        f = r["field"]
+        if f == "items":
+            kind = "wrong value"
+        elif golds[r["id"]][f] is None:
+            kind = "filled in where the label has none"
+        elif pa[r["id"]].get(f) is None:
+            kind = "left empty"
+        else:
+            kind = "wrong value"
+        through[(f, kind)] += 1
+    out["let_through_rules_and_agreement"] = [{"field": f, "kind": k, "units": n}
+                                              for (f, k), n in through.most_common()]
 
     status_counts = Counter((r["status"], r["agree"], r["correct"]) for r in rows_a)
     out["breakdown"] = [{"rule_status": s, "readings_agree": a, "correct": c, "units": n}

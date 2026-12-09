@@ -37,6 +37,20 @@ Accuracy per field. A field counts when the label or the reading has a value.
 | Card payment | 16 | 87.5% | 75.0% |
 | Line items (all prices on the receipt) | 100 | 70.0% | 43.0% |
 
+The 44 wrong fields that passed both checks, by field and kind of mistake.
+
+| Field | Mistake | Fields |
+|---|---|---|
+| Subtotal | filled in where the label has none | 24 |
+| Line items (all prices on the receipt) | wrong value | 10 |
+| Total | filled in where the label has none | 3 |
+| Service charge | filled in where the label has none | 2 |
+| Discount | filled in where the label has none | 1 |
+| Cash paid | left empty | 1 |
+| Tax | left empty | 1 |
+| Change | filled in where the label has none | 1 |
+| Cash paid | wrong value | 1 |
+
 Line items, reading A: 251 labelled items, 271 read; 223 prices matched a labelled price and 178 matched both name and price exactly.
 
 How often each rule fails on the dataset's own labels (a false alarm, since the labels are taken as right) and on reading A.
@@ -95,7 +109,7 @@ Design decisions and why:
 
 ## What this does not show
 
-- **The biggest remaining error passes both checks.** Of the 44 wrong fields that were accepted, 24 are a subtotal the model filled in where the dataset labels none, usually by repeating the total. That value is consistent with the other numbers, so the rules hold, and both readings make the same mistake, so they agree. We saw this pattern on the validation receipts too, but did not add a rule for it before the test run, and adding one now would be tuning on the test set.
+- **The biggest remaining error passes both checks.** Of the 44 wrong fields that were accepted, 24 are a subtotal the model filled in where the dataset labels none (see the table of mistakes above). That value is consistent with the other numbers, so the rules hold, and both readings make the same mistake, so they agree. We saw this pattern on the validation receipts too, but did not add a rule for it before the test run, and adding one now would be tuning on the test set.
 - **Receipts, not invoices.** CORD is Indonesian shop and restaurant receipts. Supplier invoices have other fields (supplier, invoice number, dates, purchase order, VAT identifiers), and none of those were tested.
 - **No master-data or duplicate checks.** The full design checks suppliers and orders against a company's own records and catches duplicate documents. CORD has no such records, so these checks were not built.
 - **No crops in the review queue and no correction store.** The queue lists the fields and both readings but does not cut out the region of the receipt, and no corrections were collected, because no person reviewed the queue.

@@ -50,6 +50,10 @@ def build(ev: dict, meta: dict) -> str:
                          pct(o["accuracy"]) if o else "n/a"])
     parts.append("Accuracy per field. A field counts when the label or the reading has a value.")
     parts.append(table(["Field", "Fields scored (reading A)", "Model, reading A", "OCR plus keyword rules"], rows))
+    lt = ev["let_through_rules_and_agreement"]
+    parts.append(f"The {sum(x['units'] for x in lt)} wrong fields that passed both checks, by field and kind of mistake.")
+    parts.append(table(["Field", "Mistake", "Fields"],
+                       [[FIELD_NAMES[x["field"]], x["kind"], str(x["units"])] for x in lt]))
     li = ev["line_items_reading_A"]
     parts.append(
         f"Line items, reading A: {li['gold']} labelled items, {li['pred']} read; {li['price_match']} prices "
